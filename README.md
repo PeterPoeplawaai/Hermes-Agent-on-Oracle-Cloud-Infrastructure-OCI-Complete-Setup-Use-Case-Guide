@@ -1,0 +1,2 @@
+# Hermes-Agent-on-Oracle-Cloud-Infrastructure-OCI-Complete-Setup-Use-Case-Guide
+This guide covers deploying **Hermes Agent** and its **Web Dashboard** on an Oracle Cloud Infrastructure (OCI) Ubuntu 24.04 ARM64 (`VM.Standard.A1.Flex`) instance (`wireguard-pihole`), locking down all HTTP listeners so **only your WireGuard / AmneziaWG VPN clients (`10.0.0.0/24`) can access them**, and configuring high-value automated workflows.
